@@ -8,7 +8,7 @@
     - Taiwan: 158 (158 is the UN code for Taiwan according to [https://en.wikipedia.org/wiki/ISO_3166-1_numeric](https://en.wikipedia.org/wiki/ISO_3166-1_numeric). This number also shows up in the population projection CSVs under Asia as ‘Other non-specified areas’, which makes sense. )
 
 3. Rasterize it using [GDAL](http://www.gdal.org). The following command also clips it to the same extent as our other layers, and makes sure the output raster has the same resolution as the other layers:
-``gdal_rasterize -l ne_10m_admin_0_countries -te -180.0000000 84.0000000 180.0000000 -57.0000000 -tr 0.00833333 0.00833333 -a UN_A3 ne_10m_admin_0_countries.shp ne_10m_admin_0_countries.tiff``
+``gdal_rasterize -l ne_10m_admin_0_countries -te -180.0000000 84.0000000 180.0000000 -57.0000000 -tr 0.00833333 0.00833333 -a UN_A3 ne_10m_admin_0_countries_updated.shp ne_10m_admin_0_countries_updated.tiff``
 
 4. In order to assign cells to a country that do have population in the population raster, but don't belong to a country, run ``python nibble.py``
 

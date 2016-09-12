@@ -6,4 +6,4 @@
 
 3. In order to assign cells to a country that do have population in the population raster, but don't belong to a country, run ``python nibble.py``
 
-That's all ¯\_(ツ)_/¯
+That's all ¯\\_ _(ツ)_ _/¯

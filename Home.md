@@ -1,3 +1,4 @@
-This is to document some of our work, such as the data preparation steps:
+This is to document some of our work, such as:
 
 * [Preparing the nations raster](nations_raster)
+* [Data used](data_sources)

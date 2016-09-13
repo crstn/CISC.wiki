@@ -1,7 +1,7 @@
 # Data sources
 
 * [2015 UN population prospects](https://esa.un.org/unpd/wpp/): 
-    * [Total Population, Both Sexes](https://esa.un.org/unpd/wpp/DVD/Files/1_Indicators%20(Standard)/EXCEL_FILES/1_Population/WPP2015_POP_F01_1_TOTAL_POPULATION_BOTH_SEXES.XLS)
+    * [Total Population, Both Sexes](https://esa.un.org/unpd/wpp/DVD/Files/1_Indicators%20(Standard)/EXCEL_FILES/1_Population/WPP2015_POP_F01_1_TOTAL_POPULATION_BOTH_SEXES.XLS) (we use the medium variant)
 * [2015 UN urbanization prospects](https://esa.un.org/unpd/wup/):
     * [Urban population](https://esa.un.org/unpd/wup/CD-ROM/WUP2014_XLS_CD_FILES/WUP2014-F03-Urban_Population.xls)
     * [Urbanization level](https://esa.un.org/unpd/wup/CD-ROM/WUP2014_XLS_CD_FILES/WUP2014-F02-Proportion_Urban.xls)

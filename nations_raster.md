@@ -12,4 +12,6 @@
 
 4. In order to assign cells to a country that do have population in the population raster, but don't belong to a country, run ``python nibble.py``
 
+5. Run ``SplitByCountry.py`` to split up the large raster file into more manageable chunks with one per country, cut to its bounding box.
+ 
 That's all ¯\\_ _(ツ)_ _/¯

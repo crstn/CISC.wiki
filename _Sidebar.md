@@ -1,0 +1,1 @@
+![CISC Logo](http://www.cunysustainablecities.org/wp-content/themes/editorial/images/cisc-logo-grey.png)

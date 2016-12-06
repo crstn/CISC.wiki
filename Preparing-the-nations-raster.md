@@ -1,5 +1,3 @@
-# Preparing the nations raster
-
 1. Download the [Natural Earth countries shapefile](http://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/)
 2. Replace UN_A3 in some features in `ne_10m_admin_0_countries.shp` attribute table as follows, save as `ne_10m_admin_0_countries_updated.shp`. There will still be some cells with UN_A3 code -99, i.e., they won’t correspond to any country in our CSVs, but these areas are either so small or uninhabited anyway that they don’t have any significance for our analysis.
     - Kosovo: 688 (Kosovo is not an accepted state, part of Serbia)

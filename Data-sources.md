@@ -4,3 +4,4 @@
     * [Urban population](https://esa.un.org/unpd/wup/CD-ROM/WUP2014_XLS_CD_FILES/WUP2014-F03-Urban_Population.xls)
     * [Urbanization level](https://esa.un.org/unpd/wup/CD-ROM/WUP2014_XLS_CD_FILES/WUP2014-F02-Proportion_Urban.xls)
 * [Natural Earth country boundaries](http://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
+* [2009 ESA GlobCover](http://due.esrin.esa.int/page_globcover.php)

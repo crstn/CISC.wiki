@@ -1,5 +1,3 @@
-# Preparing the ESA GlobCover raster
-
 1. Download the data from http://due.esrin.esa.int/page_globcover.php
 1. In order to clip the data to the bounding box we have on the other layers, and bring it to the same resolution (the GlobCover resolution is higher, so we need to downsample), run: 
 

@@ -3,3 +3,5 @@
 
 
     gdal_translate -outsize 43200 16920 -projwin -180.0 84.0 180.0 -57.0 -co "COMPRESS=LZW" GLOBCOVER_L4_200901_200912_V2.3.tif GLOBCOVER_L4_200901_200912_V2.3_clipped_resampled.tif
+
+1. Run `python CalculateSuburbanAreas.py` to merge the GlobCover and GRUMP datasets

@@ -9,3 +9,4 @@
 ### Other data sources we may want to consider in the future:
 * [JRC Global Human Settlement Layer](https://ec.europa.eu/jrc/en/global-human-settlement-layer)
 * [Atlas of Urban Expansion](http://datatoolkits.lincolninst.edu/subcenters/atlas-urban-expansion/)
+* [OSM Landuse](http://osmlanduse.geog.uni-heidelberg.de/#12/8.7/49.4/0/)

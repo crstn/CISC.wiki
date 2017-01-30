@@ -8,6 +8,6 @@ Lower Right ( 179.9998560, -56.9999436) (179d59'59.48"E, 56d59'59.80"S)
 
 and **raster size** is 43200, 16920
 
-Use these values with `gdal_rasterize -ot Float32 -a URBID -te -180 -56.9999436 179.999856 84 -ts 43200 16920 sdei-global-uhi-2013.shp output.tiff` to create a _Float32_ data type raster burning the values from _URBID_ (the id of the city) from the cities shapefile into the raster cells with extents and raster size of the nations raster.
+Use these values with `gdal_rasterize -ot Float32 -a URBID -te -180 -56.9999436 179.999856 84 -ts 43200 16920 sdei-global-uhi-2013.shp sdei-global-uhi-2013.tiff` to create a _Float32_ data type raster burning the values from _URBID_ (the id of the city) from the cities shapefile into the raster cells with extents and raster size of the nations raster.
 
 Open the cities shapefile in QGIS and right-click the layer to save it as a CSV file, thus exporting the attribute table.

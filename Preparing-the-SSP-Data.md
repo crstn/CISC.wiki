@@ -1,0 +1,1 @@
+In order to be able to efficiently process the SSP data, first run [PrepareSSPs.py](https://github.com/CARSILab/CISC/blob/master/PrepareSSPs.py). 

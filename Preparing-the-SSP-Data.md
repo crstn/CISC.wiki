@@ -9,4 +9,4 @@ The script will automatically also call [AddMissingCountries.py](https://github.
 
 The numbers for the parent countries that contain them in the SSPs (China, Serbia, Sudan, and Morocco) are updated accordingly.
 
-The numbers for 2010 for those countries were then updated manually with the data from https://esa.un.org/unpd/wpp/DataQuery/ .
+The numbers for 2010 for those countries were then updated manually with the data from https://esa.un.org/unpd/wup/DataQuery/ (total and urban population for these countries in 2010).

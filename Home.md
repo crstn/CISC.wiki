@@ -6,3 +6,4 @@ This is to document some of our work, such as:
 * [[Data sources]]
 * [[Clipping out the contiguous US]]
 * [[Preparing the SSP Data]]
+* [[Creating the area grid]]

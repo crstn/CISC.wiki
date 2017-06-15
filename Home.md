@@ -7,3 +7,6 @@ This is to document some of our work, such as:
 * [[Clipping out the contiguous US]]
 * [[Preparing the SSP Data]]
 * [[Creating the area grid]]
+
+As well as some non-essential, but useful stuff, such as:
+* [[Creating an animated GIF from a series of images in Mac OS terminal]]

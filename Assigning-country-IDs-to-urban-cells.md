@@ -1,1 +1,1 @@
-In order to know which country a given urban cell is in, run [AddMissingCountries.py](https://github.com/crstn/CISC/blob/master/AddMissingCountries.py).
+In order to know which country a given urban cell is in, run [AddMissingCountries.py](https://github.com/crstn/CISC/blob/master/AddMissingCountries.py) on the folder with the simulation output. This will make a copy of each urbanization layer and replace value 2 (urban) with the corresponding country ID.

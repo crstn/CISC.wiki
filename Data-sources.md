@@ -1,4 +1,5 @@
-* [Gridded Population of the World (GPW), v4](http://sedac.ciesin.columbia.edu/data/collection/gpw-v4)
+* [Gridded Population of the World (GPW), v4](http://sedac.ciesin.columbia.edu/data/collection/gpw-v4) (population count grid)
+* [Global Rural-Urban Mapping Project (GRUMP), v1](http://sedac.ciesin.columbia.edu/data/collection/grump-v1/sets/browse) (urban extents grid)
 * [SSP Database](https://tntcat.iiasa.ac.at/SspDb/dsd?Action=htmlpage&page=about)
 * [Natural Earth country boundaries](http://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
 * [2009 ESA GlobCover](http://due.esrin.esa.int/page_globcover.php)

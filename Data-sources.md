@@ -1,5 +1,5 @@
+* [Gridded Population of the World (GPW), v4](http://sedac.ciesin.columbia.edu/data/collection/gpw-v4)
 * [SSP Database](https://tntcat.iiasa.ac.at/SspDb/dsd?Action=htmlpage&page=about)
-Proportion_Urban.xls)
 * [Natural Earth country boundaries](http://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
 * [2009 ESA GlobCover](http://due.esrin.esa.int/page_globcover.php)
 

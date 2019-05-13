@@ -11,3 +11,4 @@ This is to document some of our work, such as:
 * [[Replacing large negative NANs in population rasters with 0]]
 * [[Downsampling our projection rasters for comparison with SEDAC data]]
 * [[Turning population grids into colored animated GIFs]]
+* [[Comparison of population projections]]

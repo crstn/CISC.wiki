@@ -1,3 +1,9 @@
+## 💥 The SEDAC data is also available in [1KM resolution](https://sedac.ciesin.columbia.edu/data/set/popdynamics-pop-projection-ssp-downscaled-1km-2010-2100), so the downsampling described below is actually not necessary. 
+
+The procedure for the 1KM resolution data is described in [[Comparison of population projections]]. I'm still leaving this page here for reference.
+
+---
+
 Our projection outputs are 15 times higher resolution than the [popdynamics data available from SEDAC](http://sedac.ciesin.columbia.edu/data/set/popdynamics-pop-projection-ssp-2010-2100/data-download), so in order to be able to compare them 1:1, we will downsample our data to the same extent and resolution as the SEDAC data with a combination of [gdalinfo](https://www.gdal.org/gdalinfo.html), [gdalwarp](https://www.gdal.org/gdalwarp.html), and [gdal_calc.py](https://www.gdal.org/gdal_calc.html). 
 
 Get the resolution and extent for the SEDAC data from one of the files like so:
